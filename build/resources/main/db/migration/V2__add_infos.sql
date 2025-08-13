@@ -1,0 +1,3 @@
+INSERT INTO ufo_sighting (id, location, datetime, color, shape, quantity) VALUES (1, 'Xique-xique', CURRENT_TIMESTAMP, 'Amarelo garrafinha', 'Quadrado', 4);
+INSERT INTO ufo_sighting (id, location, datetime, color, shape, quantity) VALUES (2, 'Valinhos', TIMESTAMP '2022-05-08 14:30:45', 'Vermelho Bicicleta', 'Redondo', 1);
+INSERT INTO ufo_sighting (id, location, datetime, color, shape, quantity) VALUES (3, 'Gramado', TIMESTAMP '2025-10-02 10:20:00', 'Azul cereja', 'Oval', 3);

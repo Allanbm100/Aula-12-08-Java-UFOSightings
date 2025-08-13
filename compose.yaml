@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: 'postgres:latest'
+    container_name: UFOSightings
+    environment:
+      - 'POSTGRES_DB=UFOSightings'
+      - 'POSTGRES_PASSWORD=UFOSightings'
+      - 'POSTGRES_USER=UFOSightings'
+    ports:
+      - '5432:5432'
